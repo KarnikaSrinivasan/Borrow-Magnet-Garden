@@ -297,6 +297,7 @@ window.TRAINING_LEVELS = {
     walls: [
       { x: 520, y: 245, w: 38, h: 90, type: 'hedge', blockPlayer: true, blockSeed: true }
     ],
+    // Four pedestals for all four seed types, two seeds, and two plots
     pedestals: [
       { id: 'p1', x: 185, y: 175, pole: 'N', label: 'North Totem' },
       { id: 'p2', x: 185, y: 405, pole: 'S', label: 'South Totem' },
