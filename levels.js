@@ -304,6 +304,7 @@ window.TRAINING_LEVELS = {
       { id: 'p3', x: 860, y: 165, pole: null, label: 'Upper Empty Totem' },
       { id: 'p4', x: 860, y: 415, pole: null, label: 'Lower Empty Totem' }
     ],
+    // Two seeds and two plots for the player to practice with
     seeds: [
       { id: 's1', type: 'sun', x: 340, y: 175, pole: null },
       { id: 's2', type: 'sky', x: 340, y: 405, pole: null }
