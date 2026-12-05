@@ -26,6 +26,7 @@ window.SEED_TYPES = {
     petal: '#38bdf8',
     center: '#0c4a6e'
   },
+  // mint is a new seed type added to the game
   mint: {
     id: 'mint',
     name: 'Mintleaf',
