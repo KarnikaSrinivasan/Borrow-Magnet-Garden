@@ -309,6 +309,7 @@ window.TRAINING_LEVELS = {
       { id: 's1', type: 'sun', x: 340, y: 175, pole: null },
       { id: 's2', type: 'sky', x: 340, y: 405, pole: null }
     ],
+    // Two plots for the player to practice transferring seeds into
     plots: [
       { id: 'pl1', type: 'sun', x: 755, y: 165 },
       { id: 'pl2', type: 'sky', x: 755, y: 415 }
