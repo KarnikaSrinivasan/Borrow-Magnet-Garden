@@ -13,6 +13,7 @@
   const SEED_RADIUS = 14;
   const PLOT_RADIUS = 34;
 
+  // local storage key
   const STORAGE_KEY = 'borrow_magnet_gardens_save_v1';
 
   // DOM References
