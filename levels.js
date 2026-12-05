@@ -80,7 +80,7 @@ window.LEVELS = [
   },
 
   // ================= LEVEL 2: MEDIUM =================
-  
+
   {
     id: 1,
     number: 2,
@@ -154,6 +154,7 @@ window.LEVELS = [
   },
 
   // ================= LEVEL 3: HARD =================
+  
   {
     id: 2,
     number: 3,
