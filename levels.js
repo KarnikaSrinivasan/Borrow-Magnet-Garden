@@ -315,6 +315,7 @@ window.TRAINING_LEVELS = {
       { id: 'pl2', type: 'sky', x: 755, y: 415 }
     ],
     blockers: [],
+    // Decorative flowers for visual appeal in the practice garden
     decorFlowers: [
       { x: 80, y: 80, color: '#fde047' },
       { x: 80, y: 500, color: '#bae6fd' },
