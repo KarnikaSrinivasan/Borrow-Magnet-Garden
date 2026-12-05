@@ -1,0 +1,15 @@
+{
+  "name": "borrow-magnet-gardens",
+  "version": "1.0.0",
+  "description": "G1063 Borrow Magnet Gardens - 2D HTML5 Canvas magnetic puzzle garden game",
+  "private": true,
+  "scripts": {
+    "test": "node --check audio.js && node --check levels.js && node --check game.js && node tests/verify.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karnikasrinivasan/Borrow-Magnet-Garden.git"
+  },
+  "homepage": "https://karnikasrinivasan.github.io/Borrow-Magnet-Garden/",
+  "license": "MIT"
+}
