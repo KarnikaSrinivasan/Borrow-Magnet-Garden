@@ -80,6 +80,7 @@ window.LEVELS = [
   },
 
   // ================= LEVEL 2: MEDIUM =================
+  
   {
     id: 1,
     number: 2,
