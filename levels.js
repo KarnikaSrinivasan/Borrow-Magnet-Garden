@@ -154,7 +154,7 @@ window.LEVELS = [
   },
 
   // ================= LEVEL 3: HARD =================
-  
+
   {
     id: 2,
     number: 3,
@@ -169,6 +169,7 @@ window.LEVELS = [
     instruction:
       'Limited Magnetic Energy (10 transfers)! Only 2 charges exist. Place South (-) on the central Hub Totem or inside Seed Fences, borrow charges back from bloomed flowers, and time past the Clockwork Blockers!',
     walls: [
+      
       // Left conservatory stone hedges
       { x: 290, y: 165, w: 32, h: 85, type: 'hedge', blockPlayer: true, blockSeed: true },
       { x: 290, y: 330, w: 32, h: 85, type: 'hedge', blockPlayer: true, blockSeed: true },
