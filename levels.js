@@ -17,6 +17,7 @@ window.SEED_TYPES = {
     petal: '#fb7185',
     center: '#881337'
   },
+  // sky and mint are new seed types added to the game
   sky: {
     id: 'sky',
     name: 'Skybell',
