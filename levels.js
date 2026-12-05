@@ -8,6 +8,7 @@ window.SEED_TYPES = {
     petal: '#fbbf24',
     center: '#78350f'
   },
+  // rose, sky, and mint are new seed types added to the game
   rose: {
     id: 'rose',
     name: 'Roseberry',
